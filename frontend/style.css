@@ -1,0 +1,99 @@
+body {
+    background-color: #0f0f1b; /* Dark background */
+    font-family: Arial, sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #1e1e2f; /* Dark container */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(137, 92, 255, 0.4);
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #6940aa; /* Purple text for the title */
+}
+
+.highlight {
+    color: #6940aa; /* Purple color for the "Fitness Assistant" part */
+}
+
+textarea {
+    width: 100%;
+    height: 60px;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    resize: none;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;  /* Center the buttons horizontally */
+    gap: 30px;  /* Adjust space between buttons to 30px */
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #6940aa; /* Purple button background */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #5a2fff; /* Darker purple on hover */
+}
+
+#conversationContainer {
+    max-height: 400px;
+    overflow-y: auto;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.response-box {
+    background-color: #1e1e2f;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: left;
+    white-space: pre-line;
+}
+
+.response-box h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.response-box p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.response-box a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.response-box a:hover {
+    text-decoration: underline;
+}
